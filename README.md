@@ -188,3 +188,4 @@ System Design & Docker       ██████████░░░░░░  6
 
 <!-- 10. FOOTER -->
 <p align="center">✦ Built with curiosity · Powered by code & caffeine · Shipped with ⚡ ✦</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Kaushik-20281&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
